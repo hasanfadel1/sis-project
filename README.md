@@ -6,3 +6,4 @@ Individual System Programming term project building a C++ CLI Student Informatio
 
 - Week 1 completed: repository setup, branches (`main`, `develop`, `feature/*`), initial issues, and starter skeletons.
 
+
