@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS students (
+    id SERIAL PRIMARY KEY,
+    student_no VARCHAR(20) UNIQUE NOT NULL,
+    full_name VARCHAR(100) NOT NULL,
+    department VARCHAR(80) NOT NULL,
+    gpa NUMERIC(3, 2) CHECK (gpa >= 0.00 AND gpa <= 4.00) DEFAULT 0.00,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
