@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# shellcheck source=/dev/null
 set -a && source .env && set +a
 
 docker network inspect sis-net >/dev/null 2>&1 || docker network create sis-net
